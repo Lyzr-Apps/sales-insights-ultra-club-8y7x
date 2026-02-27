@@ -1,0 +1,69 @@
+{
+  "app_name": "FunnelIQ",
+  "pattern": "manager-subagent",
+  "agents": {
+    "manager": {
+      "agent_id": "69a111cd65fa13d86075de65",
+      "name": "Funnel Analytics Coordinator",
+      "node_id": "manager_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "capabilities": {
+        "voice_config": false,
+        "image_output_config": false,
+        "file_output": true
+      }
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69a1117fd3d2bd59cbfef2c6",
+        "name": "Funnel Performance Analyst",
+        "node_id": "performance_analyst",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "capabilities": {
+          "voice_config": false,
+          "image_output_config": false,
+          "file_output": false
+        }
+      },
+      {
+        "agent_id": "69a111b343feeddf65930c44",
+        "name": "Optimization Strategist",
+        "node_id": "optimization_strategist",
+        "provider": "anthropic",
+        "model": "claude-sonnet-4-5",
+        "capabilities": {
+          "voice_config": false,
+          "image_output_config": false,
+          "file_output": false
+        }
+      },
+      {
+        "agent_id": "69a1117f43feeddf65930c42",
+        "name": "Experiment Designer",
+        "node_id": "experiment_designer",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "capabilities": {
+          "voice_config": false,
+          "image_output_config": false,
+          "file_output": false
+        }
+      }
+    ]
+  },
+  "primary_agent_id": "69a111cd65fa13d86075de65",
+  "all_agent_ids": [
+    "69a1117fd3d2bd59cbfef2c6",
+    "69a111b343feeddf65930c44",
+    "69a1117f43feeddf65930c42",
+    "69a111cd65fa13d86075de65"
+  ],
+  "response_schemas": [
+    "response_schemas/funnel_performance_analyst_response.json",
+    "response_schemas/optimization_strategist_response.json",
+    "response_schemas/experiment_designer_response.json",
+    "response_schemas/funnel_analytics_coordinator_response.json"
+  ]
+}

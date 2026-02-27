@@ -1,0 +1,62 @@
+{
+  "agent_name": "Experiment Designer",
+  "agent_id": "69a1117f43feeddf65930c42",
+  "description": "Generates specific, implementable A/B test ideas and tactical experiments for each underperforming funnel stage, including hypothesis, test design, success metrics, and expected impact",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "experiments_by_stage": [
+        {
+          "stage_name": "string",
+          "conversion_issue": "string",
+          "experiments": [
+            {
+              "title": "string",
+              "hypothesis": "string",
+              "test_design": "string",
+              "control_description": "string",
+              "variant_description": "string",
+              "primary_metric": "string",
+              "secondary_metrics": ["string"],
+              "effort_level": "string",
+              "expected_impact": "string",
+              "recommended_duration": "string",
+              "priority": "string"
+            }
+          ]
+        }
+      ],
+      "top_priority_experiments": ["string"],
+      "experimentation_roadmap_summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "experiments_by_stage": [
+        {
+          "stage_name": "sample string",
+          "conversion_issue": "sample string",
+          "experiments": [
+            {
+              "title": "sample string",
+              "hypothesis": "sample string",
+              "test_design": "sample string",
+              "control_description": "sample string",
+              "variant_description": "sample string",
+              "primary_metric": "sample string",
+              "secondary_metrics": ["sample string"],
+              "effort_level": "Medium",
+              "expected_impact": "sample string",
+              "recommended_duration": "sample string",
+              "priority": "High"
+            }
+          ]
+        }
+      ],
+      "top_priority_experiments": ["sample string"],
+      "experimentation_roadmap_summary": "Overall experimentation strategy"
+    }
+  }
+}

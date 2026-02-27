@@ -1,0 +1,124 @@
+{
+  "agent_name": "Funnel Analytics Coordinator",
+  "agent_id": "69a111cd65fa13d86075de65",
+  "description": "Coordinates sub-agents to analyze funnel data, identify opportunities, and generate experiments; aggregates all findings into a unified funnel performance report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "executive_summary": "string",
+      "funnel_health_score": "number",
+      "funnel_health_label": "string",
+      "performance_summary": {
+        "overall_conversion_rate": "number",
+        "total_top_volume": "number",
+        "total_bottom_volume": "number",
+        "stages": [
+          {
+            "stage_name": "string",
+            "volume": "number",
+            "conversion_rate": "number",
+            "drop_off_percentage": "number",
+            "benchmark_rate": "number",
+            "benchmark_status": "string"
+          }
+        ]
+      },
+      "strategic_opportunities": [
+        {
+          "priority": "string",
+          "title": "string",
+          "stage_name": "string",
+          "diagnosis": "string",
+          "recommendation": "string",
+          "expected_impact": "string",
+          "timeline": "string"
+        }
+      ],
+      "experiment_playbook": [
+        {
+          "stage_name": "string",
+          "experiments": [
+            {
+              "title": "string",
+              "hypothesis": "string",
+              "test_design": "string",
+              "effort_level": "string",
+              "expected_impact": "string",
+              "priority": "string"
+            }
+          ]
+        }
+      ],
+      "top_actions": [
+        "string"
+      ],
+      "quick_wins": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "executive_summary": "High-level summary of key findings",
+      "funnel_health_score": 0,
+      "funnel_health_label": "Healthy, Needs Attention, or Critical",
+      "performance_summary": {
+        "overall_conversion_rate": 0,
+        "total_top_volume": 0,
+        "total_bottom_volume": 0,
+        "stages": [
+          {
+            "stage_name": "sample string",
+            "volume": 0,
+            "conversion_rate": 0,
+            "drop_off_percentage": 0,
+            "benchmark_rate": 0,
+            "benchmark_status": "sample string"
+          }
+        ]
+      },
+      "strategic_opportunities": [
+        {
+          "priority": "sample string",
+          "title": "sample string",
+          "stage_name": "sample string",
+          "diagnosis": "sample string",
+          "recommendation": "sample string",
+          "expected_impact": "sample string",
+          "timeline": "sample string"
+        }
+      ],
+      "experiment_playbook": [
+        {
+          "stage_name": "sample string",
+          "experiments": [
+            {
+              "title": "sample string",
+              "hypothesis": "sample string",
+              "test_design": "sample string",
+              "effort_level": "sample string",
+              "expected_impact": "sample string",
+              "priority": "sample string"
+            }
+          ]
+        }
+      ],
+      "top_actions": [
+        "sample string"
+      ],
+      "quick_wins": [
+        "sample string"
+      ]
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

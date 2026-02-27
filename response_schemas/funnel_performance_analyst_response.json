@@ -1,0 +1,52 @@
+{
+  "agent_name": "Funnel Performance Analyst",
+  "agent_id": "69a1117fd3d2bd59cbfef2c6",
+  "description": "Processes raw funnel metrics to calculate stage-by-stage conversion rates, drop-off percentages, benchmarks against B2B industry standards, and overall funnel health scoring",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "funnel_health_score": "number",
+      "funnel_health_label": "string",
+      "total_volume_top": "number",
+      "total_volume_bottom": "number",
+      "overall_conversion_rate": "number",
+      "stage_analysis": [
+        {
+          "stage_name": "string",
+          "volume": "number",
+          "conversion_rate_to_next": "number",
+          "drop_off_percentage": "number",
+          "benchmark_rate": "number",
+          "benchmark_comparison": "string",
+          "performance_note": "string"
+        }
+      ],
+      "biggest_drop_off_stage": "string",
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "funnel_health_score": 0,
+      "funnel_health_label": "Healthy",
+      "total_volume_top": 0,
+      "total_volume_bottom": 0,
+      "overall_conversion_rate": 0,
+      "stage_analysis": [
+        {
+          "stage_name": "sample string",
+          "volume": 0,
+          "conversion_rate_to_next": 0,
+          "drop_off_percentage": 0,
+          "benchmark_rate": 0,
+          "benchmark_comparison": "sample string",
+          "performance_note": "sample string"
+        }
+      ],
+      "biggest_drop_off_stage": "Stage name with biggest drop-off",
+      "summary": "Overall funnel efficiency summary"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "agent_name": "Optimization Strategist",
+  "agent_id": "69a111b343feeddf65930c44",
+  "description": "Identifies bottleneck stages, diagnoses root causes of conversion drop-offs, and provides strategic recommendations with prioritized action items for resource allocation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "bottlenecks": [
+        {
+          "stage_name": "string",
+          "severity": "string",
+          "drop_off_rate": "number",
+          "root_cause": "string",
+          "impact_description": "string"
+        }
+      ],
+      "strategic_recommendations": [
+        {
+          "priority": "string",
+          "title": "string",
+          "bottleneck_stage": "string",
+          "diagnosis": "string",
+          "recommendation": "string",
+          "expected_impact": "string",
+          "resource_requirements": "string",
+          "timeline": "string"
+        }
+      ],
+      "overall_strategy_summary": "string",
+      "quick_wins": ["string"]
+    }
+  },
+  "example_response": {
+    "result": {
+      "bottlenecks": [
+        {
+          "stage_name": "sample string",
+          "severity": "Critical",
+          "drop_off_rate": 0,
+          "root_cause": "sample string",
+          "impact_description": "sample string"
+        }
+      ],
+      "strategic_recommendations": [
+        {
+          "priority": "Critical",
+          "title": "sample string",
+          "bottleneck_stage": "sample string",
+          "diagnosis": "sample string",
+          "recommendation": "sample string",
+          "expected_impact": "sample string",
+          "resource_requirements": "sample string",
+          "timeline": "sample string"
+        }
+      ],
+      "overall_strategy_summary": "High-level strategic overview",
+      "quick_wins": ["sample string"]
+    }
+  }
+}
